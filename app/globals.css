@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-from: #ecfdf5;
+  --bg-to: #fff7ed;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(135deg, var(--bg-from), var(--bg-to));
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+}
